@@ -66,7 +66,10 @@ The notebook implements held-out evaluation and explainability. Saved training m
 
 ## Project history
 
-- **GreenMind:** Samsung Innovation Campus group submission; Zeineb Ben Rayana served as team leader. The archived demo illustrates the original application.
-- **GreenScan:** subsequent academic AI project focused on an expanded classification pipeline.
+GreenScan is the evolution of GreenMind, a plant disease detection project I initially developed during the Samsung Innovation Campus program.
 
-Repository prepared by Zeineb Ben Rayana.
+- **GreenMind — Samsung Innovation Campus:** As team leader, I developed an end-to-end plant disease detection prototype, from dataset preparation and CNN model comparison to application development, disease prediction, care recommendations and automated PDF report generation.
+
+- **GreenScan — Academic AI Project:** I further developed the original concept by expanding the classification pipeline to 38 classes, implementing EfficientNetB0 transfer learning, fine-tuning, Grad-CAM explainability and TensorFlow Lite optimization.
+
+This project reflects my interest in applied artificial intelligence, computer vision and developing practical solutions to real-world agricultural challenges.
